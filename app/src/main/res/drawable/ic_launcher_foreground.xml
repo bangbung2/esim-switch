@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- badan kartu SIM -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,26 L58,26 L72,40 L72,80 Q72,84 68,84 L40,84 Q36,84 36,80 Z" />
+    <!-- chip -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M44,48 L64,48 L64,70 L44,70 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,48 L55,48 L55,70 L53,70 Z M44,58 L64,58 L64,60 L44,60 Z" />
+    <!-- panah tukar profil -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M76,30 L88,38 L76,46 L76,41 L68,41 L68,35 L76,35 Z" />
+</vector>
